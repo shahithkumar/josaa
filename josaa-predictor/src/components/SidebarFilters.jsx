@@ -1,4 +1,4 @@
-import { memo, useState } from 'react';
+import { memo, useState, useEffect } from 'react';
 import { SlidersHorizontal, Search, Hash, Tag, User, Layers, ChevronDown, ChevronUp } from 'lucide-react';
 
 const SidebarFilters = memo(({
@@ -19,6 +19,12 @@ const SidebarFilters = memo(({
   setSearchProgInput
 }) => {
   const [collapsed, setCollapsed] = useState(false);
+
+  useEffect(() => {
+    if (window.innerWidth <= 768) {
+      setCollapsed(true);
+    }
+  }, []);
 
   return (
     <aside className="sidebar-card" aria-label="Filters Panel">

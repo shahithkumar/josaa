@@ -5,7 +5,7 @@ from fastapi import FastAPI, Query, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(title="JOSAA Cutoff Predictor 2026 API")
-
+#a
 # Configure CORS Middleware
 app.add_middleware(
     CORSMiddleware,
